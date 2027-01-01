@@ -104,7 +104,7 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 |---|---|---|
 | Murat Gülşen | 4.1 | Proje 1 düzeltmeleri, model kartı, araştırma yönü |
 | Halil Çankaroğlu | 4.2 (1.1–1.4) | Kümeleme |
-| Mesut İşsever | 4.3 (2.1–2.3) | Aykırı gözlem |
+| Mesut İşsever | 4.3 (2.1–2.3): profil karşılaştırması, veri hatası kontrolü, işaretleme ve rastgele çıkarma deneyleri; slayt 8–10 | Aykırı gözlem |
 | Alp Aydın Özçelik | 4.4 ve 4.6 (3.0–3.2, E2.0–E2.1) | Adillik ve açıklanabilirlik |
 | Melih Turgut | 4.5 (E1.1–E1.3) | Kümeleme ve sınıflandırma |
 
@@ -112,7 +112,7 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 
 ## Yapay zekâ beyanı
 
-ChatGPT; kod taslağı, yöntem açıklamaları, notebook ve README düzenlemesi ile sunum hazırlığında kullanılmıştır. [Proje 1 beyanı](proje1/README.md).
+ChatGPT; kod taslağı, yöntem açıklamaları, notebook ve README düzenlemesi ile sunum hazırlığında kullanılmıştır. Claude (Anthropic); 2.1–2.3 bölümlerinin ek deney kodu, yorum taslakları ve slayt 8–10 ile metin düzenlemelerinde kullanılmıştır. Ayrıntılar defterin yapay zekâ beyanındadır. [Proje 1 beyanı](proje1/README.md).
 
 ## Kaynaklar
 
