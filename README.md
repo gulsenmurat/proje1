@@ -81,9 +81,9 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 **Bölüm bulguları:**
 - Kümeleme: k=2; kararlılık (ARI) 0,990 ± 0,004, siluet 0,145 ± 0,004. Ayrım tekrarlanabilir ama zayıftır ve büyük ölçüde bakiyenin sıfır olup olmamasına dayanır. DBSCAN ise müşterileri ürün sayısına göre ayırır (K-Means ile ARI yaklaşık 0,20).
 - Aykırı gözlem: IF–LOF Spearman 0,6239; ilk 20 kayıtta ortaklık yoktur. Aykırı kayıtların çıkarılması belirgin başarım katkısı göstermemiştir.
-- Alt grup analizi: Yaş gruplarında TPR %11,0–80,3 arasında değişmektedir.
+- **Alt grup analizi ve adillik (4.4).** 0,50 eşiğinde ayrılanları yakalama oranı 18–29 yaşta %11,0 ± 4,9, 50–59 yaşta %80,3 ± 4,8 oldu. Her test katındaki en yüksek ve en düşük oran arasındaki fark ortalama 70,1 ± 5,9 yüzde puandı. Bu fark tek başına ayrımcılığı kanıtlamaz.
 - Ek paket 1: Küme bilgisi eklenmesi belirgin katkı sağlamamış, ayrı küme modelleri daha düşük AUC vermiştir.
-- Ek paket 2: HGB permütasyon öneminde NumOfProducts ve Age öne çıkmıştır.
+- **Açıklanabilirlik (4.6).** HGB modelinde ürün sayısı karıştırıldığında test ROC AUC değeri 0,1301 ± 0,0089, yaş karıştırıldığında 0,1155 ± 0,0066 düştü. Eğitim verisinde ortalama ayrılma tahmini iki üründe en düşüktü (%11,4 ± 0,3). Bu sonuç, ikinci bir ürünün ayrılmayı önleyeceğini göstermez.
 
 **Sınırlılıklar:**
 - NumOfProducts ölçüm zamanı bilinmediğinden olası zamansal sızıntı adayıdır.
@@ -105,7 +105,7 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 | Murat Gülşen | 4.1 | Proje 1 düzeltmeleri, model kartı, araştırma yönü |
 | Halil Çankaroğlu | 4.2 (1.1–1.4): eğilim ve ölçekleme, k seçimi, K-Means–DBSCAN karşılaştırması, profiller ve karıştırma sınaması; slayt 5–7 | Kümeleme |
 | Mesut İşsever | 4.3 (2.1–2.3): profil karşılaştırması, veri hatası kontrolü, işaretleme ve rastgele çıkarma deneyleri; slayt 8–10 | Aykırı gözlem |
-| Alp Aydın Özçelik | 4.4 ve 4.6 (3.0–3.2, E2.0–E2.1) | Adillik ve açıklanabilirlik |
+| Alp Aydın Özçelik | 4.4 (3.0–3.2) ve 4.6 (E2.0–E2.1) | Alt grup analizi, adillik ve açıklanabilirlik (slayt 11–14) |
 | Melih Turgut | 4.5 (E1.1–E1.3) | Kümeleme ve sınıflandırma |
 
 [Proje 1 katkı beyanı](proje1/README.md#10-katkı-beyanı-ve-sunum).
@@ -113,6 +113,8 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 ## Yapay zekâ beyanı
 
 ChatGPT; kod taslağı, yöntem açıklamaları, notebook ve README düzenlemesi ile sunum hazırlığında kullanılmıştır. Claude (Anthropic); 1.1–1.4 bölümlerinin kodlarında ve yorum taslaklarında, slayt 5–7'de; 2.1–2.3 bölümlerinin ek deney kodu, yorum taslakları ve slayt 8–10 ile metin düzenlemelerinde kullanılmıştır. Ayrıntılar defterin yapay zekâ beyanındadır. [Proje 1 beyanı](proje1/README.md).
+
+Alp Aydın Özçelik, 4.4 ve 4.6 kapsamındaki kodlar, sayısal kontroller, grafikler, yorumlar, katkı beyanı, 11–14. slaytlar ve konuşma taslağı için ChatGPT ve Codex’ten yararlandı.
 
 ## Kaynaklar
 
