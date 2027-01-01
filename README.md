@@ -105,7 +105,7 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 | Murat Gülşen | 4.1 | Proje 1 düzeltmeleri, model kartı, araştırma yönü |
 | Halil Çankaroğlu | 4.2 (1.1–1.4): eğilim ve ölçekleme, k seçimi, K-Means–DBSCAN karşılaştırması, profiller ve karıştırma sınaması; slayt 5–7 | Kümeleme |
 | Mesut İşsever | 4.3 (2.1–2.3): profil karşılaştırması, veri hatası kontrolü, işaretleme ve rastgele çıkarma deneyleri; slayt 8–10 | Aykırı gözlem |
-| Alp Aydın Özçelik | 4.4 (3.0–3.2) ve 4.6 (E2.0–E2.1) | Alt grup analizi, adillik ve açıklanabilirlik (slayt 11–14) |
+| Alp Aydın Özçelik | 4.4 (3.0–3.2): alt grup hata oranları, adillik ölçütleri, ürün sayısı ve eşik kontrolleri; 4.6 (E2.0–E2.1): permütasyon önemi, kısmi bağımlılık ve vekil özellik taraması; slayt 11–14 | Alt grup analizi, adillik ve açıklanabilirlik |
 | Melih Turgut | 4.5 (E1.1–E1.3) | Kümeleme ve sınıflandırma |
 
 [Proje 1 katkı beyanı](proje1/README.md#10-katkı-beyanı-ve-sunum).
