@@ -110,23 +110,24 @@ Ders yönergesine uygun olarak her projenin dosyaları kendi klasöründedir:
 │   ├── p1_model_tum_veri.joblib
 │   ├── p1_kural_kanit.csv
 │   └── alp_dogrulama.json
-└── proje2/                      (final teslimiyle eklenecek)
+└── proje2/
+    └── BIL545_Proje2_Grup01.ipynb
 ```
 
 | Dosya | Açıklama |
 |---|---|
 | [`proje1/BIL545_Proje1_Grup01.ipynb`](./BIL545_Proje1_Grup01.ipynb) | Proje 1'in kodları, çalıştırma çıktıları, grafikler, okuma notları, yorumlar, Weka karşılaştırmaları ve beyanları |
-| [`proje1/p1_hat.joblib`](./proje1/p1_hat.joblib) | 2.5'te oluşturulan **henüz eğitilmemiş** ön işleme + Gradyan Artırma `Pipeline`'ı; Proje 2'de ilgili veri üzerinde yeniden eğitilmek üzere |
-| [`proje1/p1_model_tum_veri.joblib`](./proje1/p1_model_tum_veri.joblib) | Aynı hattın **tüm veriyle eğitilmiş** örneği; yalnızca açıklama/inceleme amacıyla; çapraz doğrulama başarımının kanıtı veya bağımsız test modeli değildir |
-| [`proje1/p1_meta.json`](./proje1/p1_meta.json) | Tohum, özellikler, dışlanan sütunlar, seçilen model ve parametreleri, CV/OOF protokolleri, ROC AUC özeti, veri SHA-256 özeti ve çalışma sürümleri |
-| [`proje1/p1_kural_kanit.csv`](./proje1/p1_kural_kanit.csv) | 116 hedef kuralı için toplulaştırılmış müşteri sayıları, ölçütler ve hedef kapsama oranı |
+| [`proje1/p1_hat.joblib`](./p1_hat.joblib) | 2.5'te oluşturulan **henüz eğitilmemiş** ön işleme + Gradyan Artırma `Pipeline`'ı; Proje 2'de ilgili veri üzerinde yeniden eğitilmek üzere |
+| [`proje1/p1_model_tum_veri.joblib`](./p1_model_tum_veri.joblib) | Aynı hattın **tüm veriyle eğitilmiş** örneği; yalnızca açıklama/inceleme amacıyla; çapraz doğrulama başarımının kanıtı veya bağımsız test modeli değildir |
+| [`proje1/p1_meta.json`](./p1_meta.json) | Tohum, özellikler, dışlanan sütunlar, seçilen model ve parametreleri, CV/OOF protokolleri, ROC AUC özeti, veri SHA-256 özeti ve çalışma sürümleri |
+| [`proje1/p1_kural_kanit.csv`](./p1_kural_kanit.csv) | 116 hedef kuralı için toplulaştırılmış müşteri sayıları, ölçütler ve hedef kapsama oranı |
 | [`proje1/alp_dogrulama.json`](./alp_dogrulama.json) | Teslim defterinin SHA-256 özeti, 26 kod hücresinin kimlikleri, süreleri ve doğrulama sonuçları |
 
 `p1_meta.json` içindeki `cv_roc_auc_ort=0.8593316162707018`, `cv_roc_auc_std=0.008677503913869976`, `seed=42` ve `sklearn_surumu=1.6.1` değerleri notebook'un 2.5 bölümünde kaydedilen bilgilerle tutarlıdır. Model dosyaları aynı bölümde `joblib.dump` aracılığıyla üretilir.
 
 **Veri paylaşımı:** `Churn_Modelling.csv`, `p1_temiz_veri.csv` ve müşteri düzeyinde `CustomerId`, `y_true`, `oof_proba` içeren `p1_oof.csv` dosyaları genel erişime açık GitHub deposuna yüklenmez. Proje 2'de ihtiyaç duyulursa kısıtlı erişimli bir ortamda tutulur. `joblib`/pickle model dosyaları yalnızca güvenilen kaynaktan yüklenmelidir; ayrıca scikit-learn sürümleri farklıysa yeniden üretmek tercih edilmelidir.
 
-**Not:** Notebook 2.5, müşteri düzeyindeki temiz veri ve OOF dosyalarının açık depoya yüklenmemesi gerektiğini açıkça belirtir. Proje 2 (final) henüz bu depoda bulunmamaktadır; teslim edildiğinde `proje2/` klasörüne eklenecektir.
+**Not:** Notebook 2.5, müşteri düzeyindeki temiz veri ve OOF dosyalarının açık depoya yüklenmemesi gerektiğini açıkça belirtir. [Proje 2 defteri](../proje2/BIL545_Proje2_Grup01.ipynb) `proje2/` klasöründe yer alır.
 
 ## 7. Google Colab'da çalıştırma
 
@@ -166,9 +167,9 @@ Defterin SHA-256 özeti `471d099aa6d16519150fd0e58dabf744f8dd6e4edd7a0a624a5088a
 
 **Weka:** Weka 3.8.7 ile ZeroR, J48 ve Apriori karşılaştırmaları ayrıca yapılmıştır. Notebook'ta Weka'nın gerçek çıktı metinleri bulunmaktadır; Colab'da **Tümünü çalıştır** komutu Weka masaüstü uygulamasındaki deneyleri yeniden çalıştırmaz.
 
-## 8. Proje 2 (final): planlanan çalışma
+## 8. Proje 2 (final)
 
-Proje 2 hazırlık aşamasındadır. Kapsamında kümeleme, aykırı gözlem analizi, alt grup incelemeleri, adillik/yanlılık değerlendirmeleri ve ilgili ek paketler yer almaktadır. Bu aşama için henüz deney sonucu raporlanmamıştır.
+[Proje 2 defteri](../proje2/BIL545_Proje2_Grup01.ipynb), Proje 1’deki model hattını ve değerlendirme protokolünü kullanır. Kümeleme, aykırı gözlem, alt grup analizi, adillik ve açıklanabilirlik bulguları [deponun ana README dosyasında](../README.md) özetlenmiştir.
 
 ## 9. Varsayımlar ve sınırlılıklar
 
@@ -187,21 +188,21 @@ Proje 2 hazırlık aşamasındadır. Kapsamında kümeleme, aykırı gözlem ana
 | Murat Gülşen | Hazırlık, 1.1–1.3, 3.1, E1.1; veri kontrolü, analiz/yorum ve koordinasyon | Slayt 2–4 – Amaç, veri kümesi ve eksiklik analizi |
 | Halil Çankaroğlu | 1.4–1.7, 3.4; kodlama/kontrol, Weka karşılaştırmaları, README ve GitHub | Slayt 5–6 – Veri sızıntısı |
 | Mesut İşsever | 2.1–2.3, E1.3; model karşılaştırması, ayar ve öznitelik önemleri | Slayt 7–10 – Model karşılaştırması, model tercihi ve istatistiksel testler |
-| Alp Aydın Özçelik | 2.4–2.5, 3.2–3.3; istatistiksel testler, çıktıların derlenmesi, kaynaklar/teslim; 3.1–3.4 bulgularının sunuma derlenmesi | **Slayt 11–14 – Veri küpü, yaş/ülke/aktiflik, birliktelik kuralları ve Python–Weka** |
+| Alp Aydın Özçelik | 2.4–2.5, 3.2–3.3; istatistiksel testler, çıktıların derlenmesi, kaynaklar/teslim; 3.1–3.4 bulgularının sunuma derlenmesi | **PowerPoint’te 17–20. slaytlar – Veri küpü, yaş/ülke/aktiflik, birliktelik kuralları ve Python–Weka** |
 | Melih Turgut | E1.2, E2.1–E2.3; OOB, öznitelik seçimi, kararlılık ve varsayım defteri | Slayt 15–17 – Öznitelik önemi ve seçimi |
 
-**Son sunum dağılımı:** Yukarıdaki sunum sütunu, Alp'in paylaştığı 20 slaytlık grup sunumu görev dağılımını yansıtır. Kod/analiz katkıları kendi sütununda korunmuştur. Slayt 18–20 genel sonuçlar, akademik kaynaklar ve kapanış için ortak kapsamdır.
+**Slayt sırası.** Google Drive’daki grup sunumu 25 slayttan oluşur. Alp Aydın Özçelik’in bölümü için kapak birinci slayt sayılarak dosyadaki sıra esas alınmıştır. Diğer üyelerin slayt numaraları ilk görev dağılımına aittir. Genel sonuçlar, akademik kaynaklar ve kapanış grubun ortak sorumluluğundadır.
 
-**Alp bölümünün kapsamı:** Murat Gülşen’in hazırladığı grup sunumundaki 11–14. slaytlar esas alınır:
+**Alp Aydın Özçelik’in sunum bölümü.** Murat Gülşen’in hazırladığı grup sunumunda Alp’in anlattığı konular 17–20. slaytlarda yer alır.
 
-| Slayt | Anlatılacak konu | Defterdeki kaynak |
+| Dosyadaki sıra | Sunum konusu | Defterdeki kaynak |
 |---|---|---|
-| 11 | Veri küpü: olgu ve üç boyut, 30 küp hücresi, roll-up ve Almanya 50–59 yaş grubunda drill-down | 3.1 |
-| 12 | B seçeneğinin gerekçesi: müşteri kayıtlarının ayrıklaştırılması, 35 öğe, FP-Growth, %2 destek ve %30 güven eşikleri | 3.2–3.3 |
-| 13 | Birliktelik kuralları: 50–59 yaş, pasif üyelik ve tek ürün profilinde %86,9 güven, 4,264 lift ve %2,2 destek; ölçütlerin ve diğer örnek kuralların yorumu | 3.3 |
-| 14 | Python–Weka karşılaştırması: Python’da 116, Weka’da 132 hedef kuralı, 116 ortak kural ve uzunluk sınırından kaynaklanan 16 ek kural | 3.3–3.4 |
+| 17 | Veri küpü: olgu ve üç boyut, 30 küp hücresi, roll-up ve Almanya 50–59 yaş grubunda drill-down | 3.1 |
+| 18 | B seçeneğinin gerekçesi: müşteri kayıtlarının ayrıklaştırılması, 35 öğe, FP-Growth, %2 destek ve %30 güven eşikleri | 3.2–3.3 |
+| 19 | Birliktelik kuralları: 50–59 yaş, pasif üyelik ve tek ürün profilinde %86,9 güven, 4,264 lift ve %2,2 destek; ölçütlerin ve diğer örnek kuralların yorumu | 3.3 |
+| 20 | Python–Weka karşılaştırması: Python’da 116, Weka’da 132 hedef kuralı, 116 ortak kural ve uzunluk sınırından kaynaklanan 16 ek kural | 3.3–3.4 |
 
-Alt grup oranlarında kullanılan paydalar farklıdır: genel 50–59 yaş grubunda **487/869 = %56,04**, Almanya 50–59 yaş grubunda **194/277 = %70,04**; 50–59 yaş, pasif ve tek ürün profilinde **218/251 = %86,85** bulunmuştur. Kurallar ve alt grup oranları nedensellik kanıtı olarak sunulmaz. Toplulaştırılmış kural sayıları ve ölçütleri notebook'un 3.3 bölümünde ve [`p1_kural_kanit.csv`](./proje1/p1_kural_kanit.csv) dosyasında incelenebilir.
+Alt grup oranlarında kullanılan paydalar farklıdır: genel 50–59 yaş grubunda **487/869 = %56,04**, Almanya 50–59 yaş grubunda **194/277 = %70,04**; 50–59 yaş, pasif ve tek ürün profilinde **218/251 = %86,85** bulunmuştur. Kurallar ve alt grup oranları nedensellik kanıtı olarak sunulmaz. Toplulaştırılmış kural sayıları ve ölçütleri notebook'un 3.3 bölümünde ve [`p1_kural_kanit.csv`](./p1_kural_kanit.csv) dosyasında incelenebilir.
 
 ### Sunum videosu ve slaytlar
 
@@ -209,7 +210,7 @@ Grup sunumunun video kaydı ve 25 slaytlık sunum dosyası, boyutları nedeniyle
 
 **[Proje 1 sunum videosu ve slaytlar (Google Drive)](https://drive.google.com/drive/folders/1nyofIef0s2Tg3YxaMAMDoGpMpqCpID7z?usp=drive_link)**
 
-Videoda her üye, yukarıdaki tabloda belirtilen slaytları kendisi anlatmaktadır. Slaytlardaki sayılar `proje1/BIL545_Proje1_Grup01.ipynb` defterinin kayıtlı çıktılarından alınmıştır.
+Videoda her üye, yukarıdaki tabloda belirtilen konuları kendisi anlatmaktadır. Slaytlardaki sayılar `proje1/BIL545_Proje1_Grup01.ipynb` defterinin kayıtlı çıktılarından alınmıştır.
 
 ## 11. Yapay zekâ kullanım beyanı
 
@@ -219,7 +220,7 @@ Videoda her üye, yukarıdaki tabloda belirtilen slaytları kendisi anlatmaktad�
 
 - **Codex (OpenAI), 1 Kasım 2026:** Alp Aydın Özçelik'in talebiyle 2.4–2.5 ve 3.2–3.3 kontrollerinin geliştirilmesi, gerçek veriyle hedefli çalıştırma, kural kanıt tablosu ve bireysel Word sunum metninin hazırlanmasında kullanıldı. Kullanıcı adına kaynakları okuduğu veya sözlü savunma yaptığı iddia edilmez.
 - **Codex (OpenAI), 2 Kasım 2026:** Alp'in aynı bölümlerindeki hesapların izlenebilirliğinin geliştirilmesi, tüm kod hücrelerinin yerel ortamda sıralı çalıştırılması, kullanıcı tarafından hazırlanan sunumun veri/kod çıktılarıyla düzeltilmesi ve Word dönüşümünde kullanıldı.
-- **Codex (OpenAI), son sunum dağılımı güncellemesi:** Slayt 11–14 için 3.1–3.4 bulgularının derlenmesinde, ham CSV'den toplulaştırılmış küp ve profil sayımlarının yeniden kontrolünde, Weka eşleşmelerinin doğrulanmasında ve Word konuşma/soru-cevap metninin hazırlanmasında kullanıldı. Mevcut kod/analiz sahiplikleri korundu.
+- **Codex (OpenAI), Alp Aydın Özçelik’in sunum hazırlığı:** Veri küpü ve birliktelik kuralları sunumu için 3.1–3.4 bulgularının derlenmesinde, ham CSV'den toplulaştırılmış küp ve profil sayımlarının yeniden kontrolünde, Weka eşleşmelerinin doğrulanmasında ve Word konuşma/soru-cevap metninin hazırlanmasında kullanıldı. Mevcut kod/analiz sahiplikleri korundu.
 - **Claude (Anthropic), Mesut İşsever, 26 Kasım 2026:** 2.1–2.3 ve E1.3 bölümlerinin ders yönergesine göre gözden geçirilmesinde, bu bölümlerin yorum taslaklarında, E1.3 hücresindeki küçük bir kod düzeltmesinde, defterin yerel ortamda doğrulama amacıyla çalıştırılmasında ve sunum konuşma notlarının taslağında kullanıldı. Bu bölümlerin analiz kodu ve sonuçları değişmedi; kayıtlı çıktılar korundu. Taslaklar grup üyesi tarafından kontrol edilip düzenlendi.
 - **Codex (OpenAI), 31 Aralık 2026.** 2.4 ve 2.5 yorumlarının bulgularla başlayacak biçimde düzenlenmesinde, çalıştırma geçmişinin ayrı bir notta toplanmasında ve teslim defterinin yerel doğrulamasında kullanıldı.
 
