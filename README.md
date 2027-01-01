@@ -132,4 +132,4 @@ Alp Aydın Özçelik, 4.4 ve 4.6 kapsamındaki kodlar, sayısal kontroller, graf
 
 ## Sunum videosu
 
-**Proje 2:** [Google Drive bağlantısı eklenecek]
+**Proje 2:** https://drive.google.com/drive/folders/1mHurBpgSPKWUWPVBdeLeT-4cvmI3QPVK?usp=drive_link
