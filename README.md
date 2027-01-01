@@ -100,7 +100,7 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 
 ## Katkı beyanı
 
-| Üye | Planlanan Proje 2 sorumluluğu | Sunumda anlatacağı alt başlık |
+| Üye | Proje 2 sorumluluğu | Sunumda anlatacağı alt başlık |
 |---|---|---|
 | Murat Gülşen | 4.1 | Proje 1 düzeltmeleri, model kartı, araştırma yönü |
 | Halil Çankaroğlu | 4.2 (1.1–1.4) | Kümeleme |
