@@ -112,7 +112,7 @@ Müşteri özelliklerinden bankadan ayrılma riski ne ölçüde tahmin edilebili
 
 ## Yapay zekâ beyanı
 
-ChatGPT; kod taslağı, yöntem açıklamaları, notebook ve README düzenlemesi ile sunum hazırlığında kullanılmıştır. Claude (Anthropic); 1.1–1.4 bölümlerinde detek alınmıştır , 2.1–2.3 bölümlerinin ek deney kodu, yorum taslakları ve slayt 8–10 ile metin düzenlemelerinde kullanılmıştır. Ayrıntılar defterin yapay zekâ beyanındadır. [Proje 1 beyanı](proje1/README.md).
+ChatGPT; kod taslağı, yöntem açıklamaları, notebook ve README düzenlemesi ile sunum hazırlığında kullanılmıştır. Claude (Anthropic); 1.1–1.4 bölümlerinin kodlarında ve yorum taslaklarında, slayt 5–7'de; 2.1–2.3 bölümlerinin ek deney kodu, yorum taslakları ve slayt 8–10 ile metin düzenlemelerinde kullanılmıştır. Ayrıntılar defterin yapay zekâ beyanındadır. [Proje 1 beyanı](proje1/README.md).
 
 ## Kaynaklar
 
